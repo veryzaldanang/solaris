@@ -11,6 +11,8 @@ Prototipe ini dibuat untuk mata kuliah Praktik Keinsinyuran. Modelnya transparan
 - Pemeriksaan kriteria kelayakan (NPV, IRR terhadap target, payback)
 - Analisis sensitivitas (diagram tornado) dan skenario pesimistis/dasar/optimistis
 - Simpan dan bandingkan beberapa skenario
+- Aspek K3L: biaya K3 dan pengelolaan lingkungan masuk ke arus kas, plus indikator emisi CO2 yang dihindari, kebutuhan air, limbah modul, dan lahan
+- Dashboard emisi karbon: CO2 yang dihindari per tahun dan kumulatif (bruto dan neto setelah emisi siklus hidup), waktu balik karbon, dan sensitivitas faktor emisi jaringan
 - Pemilihan lokasi lewat peta, dengan data radiasi matahari (PSH) dari NASA POWER
 - Ekspor proyeksi arus kas ke CSV dan laporan studi kelayakan ke PDF
 

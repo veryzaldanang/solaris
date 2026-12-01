@@ -15,4 +15,4 @@ desktop.ini
 .idea/
 
 # Pengaturan lokal Claude Code
-.claude/settings.local.json
+.claude/
