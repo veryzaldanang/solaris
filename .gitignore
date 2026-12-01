@@ -1,0 +1,18 @@
+# Backup dan arsip
+*.zip
+*BACKUP*
+*.bak
+
+# Hasil ekspor aplikasi
+*.csv
+*.pdf
+
+# File sistem / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Pengaturan lokal Claude Code
+.claude/settings.local.json
